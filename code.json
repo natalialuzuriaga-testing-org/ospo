@@ -1,0 +1,45 @@
+{
+  "name": "ospo",
+  "version": "1.0.0",
+  "description": "Contains PRs and Issues",
+  "status": "",
+  "permissions": {
+    "licenses": [],
+    "usageType": [
+      "openSource"
+    ],
+    "exemptionText": ""
+  },
+  "organization": "",
+  "repositoryURL": "https://github.com/natalialuzuriaga-testing-org/ospo",
+  "repositoryVisibility": "public",
+  "homepageURL": "",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
+  "vcs": "git",
+  "laborHours": 806,
+  "reuseFrequency": {
+    "forks": 1,
+    "clones": 0
+  },
+  "languages": [],
+  "maintenance": "",
+  "contractNumber": [],
+  "SBOM": "https://github.com/natalialuzuriaga-testing-org/ospo/network/dependencies",
+  "relatedCode": [],
+  "reusedCode": [],
+  "partners": [],
+  "date": {
+    "created": "2026-05-11T23:09:04Z",
+    "lastModified": "2026-12-14T20:38:44Z",
+    "metadataLastUpdated": "2027-01-01T04:47:20.358Z"
+  },
+  "tags": [],
+  "contact": {
+    "email": "",
+    "name": ""
+  },
+  "feedbackMechanism": "https://github.com/natalialuzuriaga-testing-org/ospo/issues",
+  "AIUseCaseID": "0"
+}
